@@ -1,0 +1,10 @@
+Neighborhood,Location,bedrooms,bathrooms,house size(sqft),price(k$)
+Beverly Hills,Los Angeles,5,6,5000,3000
+Upper East Side,New York City,4,3,3500,2500
+Pacific Heights,San Francisco,3,2,2500,1800
+Georgetown,Washington D.C.,4,4,4000,2800
+South Beach,Miami,2,2,1500,1200
+Gold Coast,Chicago,3,3,3000,2000
+Back Bay,Boston,2,1,2000,1500
+Buckhead,Atlanta,4,3,3500,2200
+Old Town,Alexandria,3,2,2500,1700
